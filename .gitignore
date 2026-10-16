@@ -1,0 +1,10 @@
+data/*
+!data/.gitkeep
+models/*.pth
+models/*.pt
+*.ckpt
+wandb/
+__pycache__/
+.ipynb_checkpoints/
+*.csv
+!requirements.txt
