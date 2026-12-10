@@ -1,4 +1,4 @@
-# SurfaceGuard AI: Industrial Surface Defect Segmentation
+# SurfaceGuard AI: Industrial Surface Anomaly Segmentation
 
 **Course:** Deep Learning & Generative AI Project (BSDA2001P), IIT Madras BS in Data Science, T3-2026
 **Roll no:** 23f3004437
