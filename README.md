@@ -62,7 +62,7 @@ Per-class holdout Dice of the final pipeline: defect_a 0.510, defect_b 0.469, de
 ## 6. Repository structure
 ```
 dl-genai-project-26-t3/
-├── notebooks/        final Kaggle notebook and experiments notebook (milestone notebooks live on their branches)
+├── notebooks/        final Kaggle notebook, experiments notebook and milestone-1 to milestone-5 notebooks
 ├── src/
 │   ├── utils.py      data loading, RLE, metric, dataset, models, loss, TTA prediction, post-processing
 │   ├── train.py      trains the 4 models with W&B logging, tunes post-processing, picks the best ensemble
@@ -75,7 +75,7 @@ dl-genai-project-26-t3/
 └── README.md
 ```
 
-**Branches:** `main` holds the final code; each milestone has its own branch (`milestone-1` to `milestone-5`) with its notebook in `notebooks/`.
+**Branches:** `main` holds the final code; each milestone was developed on its own branch (`milestone-1` to `milestone-5`) and merged into `main` with a pull request. The milestone branches are kept.
 
 ## 7. How to run
 On a Kaggle GPU notebook with the competition data attached and the `WANDB_API_KEY` secret set:
